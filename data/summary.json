@@ -1,0 +1,18 @@
+{
+  "dataset_root": "C:/edi3/HSS-IAD/HSS-IAD",
+  "seed": 42,
+  "val_frac": 0.35,
+  "hash_threshold": 4,
+  "total_images": 12075,
+  "splits": {
+    "train": 8580,
+    "test": 2272,
+    "val": 1223
+  },
+  "labels": {
+    "good": 10513,
+    "defective": 1562
+  },
+  "integrity_issue_counts": {},
+  "manifest_sha256": "b5d3b70f372d7eddf0589c25a0b8cce73e3b897f440616b5066bbfdb1d039898"
+}

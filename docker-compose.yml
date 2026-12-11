@@ -1,0 +1,47 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: hss_iad
+      POSTGRES_PASSWORD: hss_iad_password
+      POSTGRES_DB: hss_iad
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U hss_iad"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    environment:
+      DATABASE_URL: postgresql+psycopg://hss_iad:hss_iad_password@postgres:5432/hss_iad
+      HSS_STORAGE_DIR: /app/storage
+      HSS_DATASET_ROOT: /app/HSS-IAD/HSS-IAD
+    volumes:
+      - ./models:/app/models
+      - ./artifacts:/app/artifacts
+      - ./storage:/app/storage
+      - ./HSS-IAD:/app/HSS-IAD:ro
+    ports:
+      - "8000:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile.frontend
+    ports:
+      - "3000:80"
+    depends_on:
+      - api
+
+volumes:
+  pgdata:

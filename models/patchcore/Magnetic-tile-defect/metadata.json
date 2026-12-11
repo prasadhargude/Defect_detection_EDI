@@ -1,0 +1,46 @@
+{
+  "category": "Magnetic-tile-defect",
+  "model_name": "patchcore",
+  "version": "1.0.0",
+  "backbone": "wide_resnet50_2",
+  "layers": [
+    "layer2",
+    "layer3"
+  ],
+  "coreset_vectors": 7000,
+  "num_neighbors": 1,
+  "input_size": [
+    384,
+    384
+  ],
+  "onnx_expects_01": true,
+  "onnx_parity_diff": 3e-06,
+  "eval_split": "val",
+  "track": "Track A (unsupervised)",
+  "fit_seconds": 38.5,
+  "metrics_val": {
+    "image_auroc": 0.9576,
+    "pixel_auroc": 0.7364,
+    "aupro_03": 0.688,
+    "latency_ms_gpu": 40.38
+  },
+  "calibrated_threshold": 2.242098,
+  "calibration": {
+    "f1_max": {
+      "policy": "f1_max",
+      "threshold": 2.242097854614258,
+      "f1": 0.956140350877193,
+      "far": 0.05217391304347826,
+      "frr": 0.12121212121212122
+    },
+    "target_far_05": {
+      "policy": "target_far(0.05)",
+      "threshold": 2.1935315132141113,
+      "far": 0.043478260869565216,
+      "frr": 0.24242424242424243
+    }
+  },
+  "map_min": 0.2722291350364685,
+  "map_max": 3.3533241748809814,
+  "trained_at_utc": "2026-12-10T16:59:24.546104+00:00"
+}

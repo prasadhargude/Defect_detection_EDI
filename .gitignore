@@ -1,0 +1,58 @@
+# Raw dataset (train/val/test images — keeps manifest & reports tracked in data/ & reports/)
+HSS-IAD/
+__MACOSX/
+
+# Trained heavy model weights & archives (drop-in binaries live locally or on Kaggle; keep metadata & tolerances JSON)
+*.onnx
+*.onnx.data
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.zip
+models/**/*.onnx
+models/**/*.onnx.data
+models/**/*.pt
+models/**/*.pth
+models/**/*.ckpt
+artifacts/**/*.onnx
+artifacts/**/*.pt
+artifacts/**/*.pth
+artifacts/**/*.ckpt
+
+# Local runtime storage (SQLite DB & uploaded inspection images)
+storage/*.db
+storage/*.sqlite*
+storage/inspections/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Node / Vite / TanStack frontend
+node_modules/
+dist/
+dist-ssr/
+.output/
+.vinxi/
+.tanstack/
+.nitro/
+logs/
+*.log
+npm-debug.log*
+*.local
+
+# Editor / OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,46 @@
+{
+  "category": "Casting_class1",
+  "model_name": "patchcore",
+  "version": "1.0.0",
+  "backbone": "wide_resnet50_2",
+  "layers": [
+    "layer2",
+    "layer3"
+  ],
+  "coreset_vectors": 6000,
+  "num_neighbors": 1,
+  "input_size": [
+    384,
+    384
+  ],
+  "onnx_expects_01": true,
+  "onnx_parity_diff": 4e-06,
+  "eval_split": "val",
+  "track": "Track A (unsupervised)",
+  "fit_seconds": 32.75,
+  "metrics_val": {
+    "image_auroc": 0.2143,
+    "pixel_auroc": 0.7518,
+    "aupro_03": 0.2955,
+    "latency_ms_gpu": 57.74
+  },
+  "calibrated_threshold": 2.686119,
+  "calibration": {
+    "f1_max": {
+      "policy": "f1_max",
+      "threshold": 2.6861186027526855,
+      "f1": 0.7777777777777778,
+      "far": 0.0,
+      "frr": 1.0
+    },
+    "target_far_05": {
+      "policy": "target_far(0.05)",
+      "threshold": 2.6861186027526855,
+      "far": 0.0,
+      "frr": 1.0
+    }
+  },
+  "map_min": 0.46914276480674744,
+  "map_max": 3.0612449645996094,
+  "trained_at_utc": "2026-12-10T16:53:12.927830+00:00"
+}

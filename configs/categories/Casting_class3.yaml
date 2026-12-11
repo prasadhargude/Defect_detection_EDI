@@ -1,0 +1,22 @@
+category: Casting_class3
+kind: object
+geometry_enabled: true
+anomaly_model: patchcore
+# Casting_class3 has 6/23 defects < 0.1% area (min 0.009%); keep >= 512x512 (768x768 for YOLO)
+input_size: [512, 512]
+patchcore:
+  backbone: wide_resnet50_2
+  layers: ["layer2", "layer3"]
+  coreset_sampling_ratio: 0.15
+  num_neighbors: 9
+yolo_seg:
+  imgsz: 768
+  conf: 0.20
+thresholds:
+  anomaly_score: 0.50
+  review_margin: 0.05
+  yolo_conf: 0.20
+  yolo_mask_area_frac: 0.0001
+geometry:
+  tolerance_k_sigma: 3.0
+  check_holes: true

@@ -1,0 +1,46 @@
+{
+  "category": "KolektorSDD2",
+  "model_name": "patchcore",
+  "version": "1.0.0",
+  "backbone": "wide_resnet50_2",
+  "layers": [
+    "layer2",
+    "layer3"
+  ],
+  "coreset_vectors": 8000,
+  "num_neighbors": 1,
+  "input_size": [
+    512,
+    256
+  ],
+  "onnx_expects_01": true,
+  "onnx_parity_diff": 1e-06,
+  "eval_split": "val",
+  "track": "Track A (unsupervised)",
+  "fit_seconds": 102.83,
+  "metrics_val": {
+    "image_auroc": 0.9746,
+    "pixel_auroc": 0.9565,
+    "aupro_03": 0.9079,
+    "latency_ms_gpu": 42.86
+  },
+  "calibrated_threshold": 1.960558,
+  "calibration": {
+    "f1_max": {
+      "policy": "f1_max",
+      "threshold": 1.9605581760406494,
+      "f1": 0.8962655601659751,
+      "far": 0.136,
+      "frr": 0.025559105431309903
+    },
+    "target_far_05": {
+      "policy": "target_far(0.05)",
+      "threshold": 1.815403699874878,
+      "far": 0.048,
+      "frr": 0.1597444089456869
+    }
+  },
+  "map_min": 0.2692925035953522,
+  "map_max": 3.5522475242614746,
+  "trained_at_utc": "2026-12-10T16:58:03.457785+00:00"
+}

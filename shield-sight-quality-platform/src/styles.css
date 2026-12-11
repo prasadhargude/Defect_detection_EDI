@@ -1,0 +1,185 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * FITWEL AI HEAT SHIELD INSPECTION — industrial design system.
+ * Dark HMI theme. All colors are oklch semantic tokens.
+ * Status colors: pass (green), fail (red), review (amber), info (blue), idle (gray).
+ */
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 2px);
+  --radius-md: var(--radius);
+  --radius-lg: calc(var(--radius) + 2px);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 6px);
+  --radius-3xl: calc(var(--radius) + 8px);
+  --radius-4xl: calc(var(--radius) + 12px);
+
+  --font-sans: "Barlow", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-panel: var(--panel);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-offset-background: var(--background);
+
+  --color-pass: var(--pass);
+  --color-pass-foreground: var(--pass-foreground);
+  --color-pass-muted: var(--pass-muted);
+  --color-fail: var(--fail);
+  --color-fail-foreground: var(--fail-foreground);
+  --color-fail-muted: var(--fail-muted);
+  --color-review: var(--review);
+  --color-review-foreground: var(--review-foreground);
+  --color-review-muted: var(--review-muted);
+  --color-info: var(--info);
+  --color-info-foreground: var(--info-foreground);
+  --color-info-muted: var(--info-muted);
+  --color-idle: var(--idle);
+
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-chart-6: var(--chart-6);
+
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+:root {
+  --radius: 0.25rem;
+
+  --background: oklch(0.19 0.014 250);
+  --foreground: oklch(0.94 0.006 250);
+  --card: oklch(0.235 0.014 252);
+  --card-foreground: oklch(0.94 0.006 250);
+  --panel: oklch(0.215 0.014 252);
+  --popover: oklch(0.24 0.015 252);
+  --popover-foreground: oklch(0.94 0.006 250);
+
+  --primary: oklch(0.66 0.15 240);
+  --primary-foreground: oklch(0.16 0.02 250);
+  --secondary: oklch(0.29 0.015 252);
+  --secondary-foreground: oklch(0.92 0.006 250);
+  --muted: oklch(0.28 0.014 252);
+  --muted-foreground: oklch(0.68 0.014 252);
+  --accent: oklch(0.31 0.018 252);
+  --accent-foreground: oklch(0.95 0.006 250);
+  --destructive: oklch(0.6 0.21 25);
+  --destructive-foreground: oklch(0.97 0.01 25);
+
+  --border: oklch(0.32 0.015 252);
+  --input: oklch(0.3 0.015 252);
+  --ring: oklch(0.62 0.13 240);
+
+  --pass: oklch(0.72 0.17 148);
+  --pass-foreground: oklch(0.17 0.03 148);
+  --pass-muted: oklch(0.72 0.17 148 / 14%);
+  --fail: oklch(0.63 0.21 25);
+  --fail-foreground: oklch(0.98 0.01 25);
+  --fail-muted: oklch(0.63 0.21 25 / 15%);
+  --review: oklch(0.8 0.15 78);
+  --review-foreground: oklch(0.2 0.04 78);
+  --review-muted: oklch(0.8 0.15 78 / 15%);
+  --info: oklch(0.7 0.13 240);
+  --info-foreground: oklch(0.17 0.03 240);
+  --info-muted: oklch(0.7 0.13 240 / 14%);
+  --idle: oklch(0.6 0.01 252);
+
+  --chart-1: oklch(0.7 0.13 240);
+  --chart-2: oklch(0.72 0.17 148);
+  --chart-3: oklch(0.8 0.15 78);
+  --chart-4: oklch(0.63 0.21 25);
+  --chart-5: oklch(0.66 0.11 200);
+  --chart-6: oklch(0.6 0.02 252);
+
+  --sidebar: oklch(0.175 0.014 252);
+  --sidebar-foreground: oklch(0.82 0.008 250);
+  --sidebar-primary: oklch(0.7 0.13 240);
+  --sidebar-primary-foreground: oklch(0.16 0.02 250);
+  --sidebar-accent: oklch(0.26 0.016 252);
+  --sidebar-accent-foreground: oklch(0.96 0.006 250);
+  --sidebar-border: oklch(0.28 0.014 252);
+  --sidebar-ring: oklch(0.62 0.13 240);
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  html {
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    font-feature-settings: "tnum" 1;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    letter-spacing: -0.01em;
+  }
+}
+
+@utility mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Small uppercase technical label used across panels */
+@utility label-tech {
+  font-size: 0.6875rem;
+  line-height: 1rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--color-muted-foreground);
+  font-weight: 600;
+}
+
+@utility panel-grid {
+  background-image:
+    linear-gradient(var(--color-border) 1px, transparent 1px),
+    linear-gradient(90deg, var(--color-border) 1px, transparent 1px);
+  background-size: 32px 32px;
+  opacity: 0.25;
+}

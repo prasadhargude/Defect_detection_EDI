@@ -1,0 +1,21 @@
+category: Casting_class1
+kind: object
+geometry_enabled: true
+anomaly_model: patchcore
+input_size: [512, 512]
+patchcore:
+  backbone: wide_resnet50_2
+  layers: ["layer2", "layer3"]
+  coreset_sampling_ratio: 0.10
+  num_neighbors: 9
+yolo_seg:
+  imgsz: 640
+  conf: 0.25
+thresholds:
+  anomaly_score: 0.50
+  review_margin: 0.05
+  yolo_conf: 0.25
+  yolo_mask_area_frac: 0.0004
+geometry:
+  tolerance_k_sigma: 3.0
+  check_holes: true

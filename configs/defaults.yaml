@@ -1,0 +1,42 @@
+# Global defaults for HSS-IAD Inspection System
+seed: 42
+input_size: [512, 512]
+
+patchcore:
+  backbone: wide_resnet50_2
+  layers: ["layer2", "layer3"]
+  coreset_sampling_ratio: 0.10
+  num_neighbors: 9
+
+efficientad:
+  model_size: medium
+  padding: false
+  max_epochs: 70
+
+dinomaly:
+  encoder_name: dinov2reg_vit_base_14
+  max_steps: 5000
+
+uniad:
+  backbone: efficientnet_b4
+  max_epochs: 100
+
+yolo_seg:
+  weights: yolo11n-seg.pt
+  epochs: 80
+  imgsz: 640
+  conf: 0.25
+  iou: 0.45
+
+thresholds:
+  policy: f1_max
+  target_far: 0.05
+  anomaly_score: 0.50
+  review_margin: 0.05
+  yolo_conf: 0.25
+  yolo_mask_area_frac: 0.0005
+
+geometry:
+  tolerance_k_sigma: 3.0
+  min_contour_iou: 0.85
+  max_orientation_deg: 5.0

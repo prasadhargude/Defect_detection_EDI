@@ -1,0 +1,45 @@
+# Production model selection per category (populated & updated in Phase 3)
+# Track A: pure unsupervised models (patchcore, efficientad, dinomaly, uniad)
+# Track B: hybrid (selected anomaly model + yolo_seg + geometry where applicable)
+
+production:
+  Casting_class1:
+    model: patchcore
+    mode: class_separated
+    yolo_enabled: true
+    geometry_enabled: true
+  Casting_class2:
+    model: patchcore
+    mode: class_separated
+    yolo_enabled: true
+    geometry_enabled: true
+  Casting_class3:
+    model: patchcore
+    mode: class_separated
+    yolo_enabled: true
+    geometry_enabled: true
+  KolektorSDD:
+    model: patchcore
+    mode: class_separated
+    yolo_enabled: true
+    geometry_enabled: false
+  KolektorSDD2:
+    model: patchcore
+    mode: class_separated
+    yolo_enabled: true
+    geometry_enabled: false
+  Magnetic-tile-defect:
+    model: patchcore
+    mode: class_separated
+    yolo_enabled: true
+    geometry_enabled: false
+  STEEL:
+    model: patchcore
+    mode: class_separated
+    yolo_enabled: true
+    geometry_enabled: false
+
+selection_rule:
+  metric: aupro
+  min_image_auroc_vs_baseline: -0.01
+  max_latency_ms_gpu: 150.0

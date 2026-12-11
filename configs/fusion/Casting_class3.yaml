@@ -1,0 +1,7 @@
+mode: rules
+review_margin: 0.05
+yolo_conf_threshold: 0.20
+yolo_mask_area_threshold: 0.0001
+amap_area_threshold: 0.001
+geometry_fail_threshold: 1.0
+geometry_warn_threshold: 0.70

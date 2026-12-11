@@ -1,0 +1,19 @@
+category: KolektorSDD2
+kind: texture
+geometry_enabled: false
+anomaly_model: patchcore
+# Native ~230x640 vertical strip
+input_size: [640, 256]
+patchcore:
+  backbone: wide_resnet50_2
+  layers: ["layer2", "layer3"]
+  coreset_sampling_ratio: 0.08
+  num_neighbors: 9
+yolo_seg:
+  imgsz: 640
+  conf: 0.25
+thresholds:
+  anomaly_score: 0.50
+  review_margin: 0.05
+  yolo_conf: 0.25
+  yolo_mask_area_frac: 0.0002

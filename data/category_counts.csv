@@ -1,0 +1,8 @@
+category,kind,test_defective,test_good,train_good,val_defective,val_good,fg_masks,unique_dup_groups,max_dup_group_size,total_images
+Casting_class1,object,12,8,440,7,4,440,442,5,471
+Casting_class2,object,32,25,1242,17,14,1242,1070,37,1330
+Casting_class3,object,15,12,341,8,6,95,366,6,382
+KolektorSDD,texture,34,31,300,18,16,0,384,2,399
+KolektorSDD2,texture,231,581,2085,125,313,0,3335,1,3335
+Magnetic-tile-defect,texture,214,62,857,115,33,0,951,6,1281
+STEEL,texture,477,538,3315,257,290,0,4205,122,4877

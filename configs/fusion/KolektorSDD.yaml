@@ -1,0 +1,5 @@
+mode: rules
+review_margin: 0.05
+yolo_conf_threshold: 0.25
+yolo_mask_area_threshold: 0.0004
+amap_area_threshold: 0.002

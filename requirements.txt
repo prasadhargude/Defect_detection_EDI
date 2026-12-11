@@ -1,0 +1,23 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+sqlalchemy>=2.0.0
+pydantic>=2.7.0
+python-multipart>=0.0.9
+numpy>=1.26.0
+pandas>=2.2.0
+pillow>=10.3.0
+scipy>=1.13.0
+scikit-learn>=1.5.0
+pyyaml>=6.0.1
+joblib>=1.4.0
+reportlab>=4.1.0
+psutil>=5.9.0
+pytest>=8.2.0
+httpx>=0.27.0
+# Optional local inference runtimes (recommended for running Kaggle-exported .onnx models locally):
+onnxruntime>=1.18.0
+opencv-python-headless>=4.10.0
+# Optional GPU/PyTorch runtimes (installed automatically in Kaggle notebooks):
+# torch
+# anomalib
+# ultralytics

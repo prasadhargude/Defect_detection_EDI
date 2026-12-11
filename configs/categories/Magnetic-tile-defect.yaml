@@ -1,0 +1,19 @@
+category: Magnetic-tile-defect
+kind: texture
+geometry_enabled: false
+anomaly_model: patchcore
+# Variable resolution; 36/329 defects < 0.1% area
+input_size: [512, 512]
+patchcore:
+  backbone: wide_resnet50_2
+  layers: ["layer2", "layer3"]
+  coreset_sampling_ratio: 0.10
+  num_neighbors: 9
+yolo_seg:
+  imgsz: 640
+  conf: 0.25
+thresholds:
+  anomaly_score: 0.50
+  review_margin: 0.05
+  yolo_conf: 0.25
+  yolo_mask_area_frac: 0.0002

@@ -1,0 +1,46 @@
+{
+  "n_train_samples": 1242,
+  "k_sigma": 3.0,
+  "features": {
+    "fg_area_frac": {
+      "mean": 0.149681,
+      "std": 0.105032,
+      "min": 0.009537,
+      "max": 0.465881
+    },
+    "solidity": {
+      "mean": 0.923508,
+      "std": 0.129399,
+      "min": 0.4956,
+      "max": 1.0
+    },
+    "circularity": {
+      "mean": 0.351243,
+      "std": 0.241793,
+      "min": 0.0457,
+      "max": 1.0
+    },
+    "pca_aspect_ratio": {
+      "mean": 2.234006,
+      "std": 1.5469,
+      "min": 1.0007,
+      "max": 27.0874
+    },
+    "hu_log1": {
+      "mean": 0.499504,
+      "std": 0.172108,
+      "min": -0.3718,
+      "max": 0.7982
+    },
+    "hu_log2": {
+      "mean": 1.855692,
+      "std": 0.994377,
+      "min": -0.7413,
+      "max": 7.8033
+    }
+  },
+  "hole_count_range": [
+    0,
+    7
+  ]
+}

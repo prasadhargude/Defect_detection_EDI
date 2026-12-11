@@ -1,0 +1,46 @@
+{
+  "category": "STEEL",
+  "model_name": "patchcore",
+  "version": "1.0.0",
+  "backbone": "wide_resnet50_2",
+  "layers": [
+    "layer2",
+    "layer3"
+  ],
+  "coreset_vectors": 8000,
+  "num_neighbors": 1,
+  "input_size": [
+    256,
+    768
+  ],
+  "onnx_expects_01": true,
+  "onnx_parity_diff": 3e-06,
+  "eval_split": "val",
+  "track": "Track A (unsupervised)",
+  "fit_seconds": 135.18,
+  "metrics_val": {
+    "image_auroc": 0.6646,
+    "pixel_auroc": 0.8639,
+    "aupro_03": 0.5495,
+    "latency_ms_gpu": 46.65
+  },
+  "calibrated_threshold": 2.207476,
+  "calibration": {
+    "f1_max": {
+      "policy": "f1_max",
+      "threshold": 2.2074760084282863,
+      "f1": 0.6693877551020407,
+      "far": 0.042801556420233464,
+      "frr": 0.8
+    },
+    "target_far_05": {
+      "policy": "target_far(0.05)",
+      "threshold": 2.2094251391005844,
+      "far": 0.04669260700389105,
+      "frr": 0.7965517241379311
+    }
+  },
+  "map_min": 0.12960053980350494,
+  "map_max": 3.6598827838897705,
+  "trained_at_utc": "2026-12-10T17:02:47.952901+00:00"
+}

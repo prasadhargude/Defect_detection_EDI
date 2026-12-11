@@ -1,0 +1,8 @@
+model,mode,category,I-AUROC,P-AUROC,AUPRO@0.3,latency_ms,thr_f1
+efficientad,class_separated,Casting_class1,0.6071,0.6647,0.3828,90.53,0.030515
+efficientad,class_separated,Casting_class2,0.6134,0.74,0.4749,80.37,0.124479
+efficientad,class_separated,Casting_class3,0.6667,0.7453,0.5001,82.89,0.080368
+efficientad,class_separated,KolektorSDD,0.7569,0.7793,0.4583,81.74,0.125327
+efficientad,class_separated,KolektorSDD2,0.9113,0.7695,0.6492,84.31,1.605731
+efficientad,class_separated,Magnetic-tile-defect,0.7813,0.613,0.3414,81.36,0.018261
+efficientad,class_separated,STEEL,0.4985,0.7108,0.3697,83.82,0.802913
